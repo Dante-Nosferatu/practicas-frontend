@@ -1,0 +1,223 @@
+:root{
+    --poppins: "Poppins", sans-serif;   
+
+}
+
+
+body{
+    padding: 100px 20px;
+    margin: 0;
+
+    font-family: var(--poppins);
+    background-color: hsl(0, 0%, 98%);
+}
+
+.Main_tittle1{
+    font-weight: 200;
+   
+    display: flex;
+    justify-content: center;
+    
+    width: 300px;
+
+    margin: auto;
+}
+
+.Main_tittle2{
+    font-weight: 600;
+
+    display: flex;
+    justify-content: center;
+    
+    width: 300px;
+
+    margin: auto;
+}
+
+
+.descriiption{
+    font-weight: 300 ;
+
+
+    display: flex;
+    justify-content: center;
+
+    text-align: center;
+    line-height: 25px;
+
+    margin: auto;
+
+    margin-top: 20px;
+    
+    width: 320px;
+
+    color: hsl(180, 62%, 55%)
+}
+
+.temas{
+    margin: auto;
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+    width: 300px;
+
+    
+}
+
+
+.eti_1{  
+    border-top: 4px hsl(229, 6%, 66%) solid;
+    box-shadow: 0px 10px 15px 10px rgb(236, 232, 241)  ;
+    
+    border-radius: 5px;
+
+    margin: 50px auto 0 auto;
+    padding: 0 10px 0 20px;
+}
+
+
+
+.eti_2{  
+    border-top: 4px hsl(0, 78%, 62%) solid;
+    box-shadow: 0px 10px 15px 10px rgb(236, 232, 241)  ;
+    
+    border-radius: 5px;
+
+    margin: 50px auto 0 auto;
+    padding: 0 10px 0 20px;
+}
+
+.eti_3{  
+    border-top: 4px hsl(34, 97%, 64%) solid;
+    box-shadow: 0px 10px 15px 10px rgb(236, 232, 241)  ;
+    
+    border-radius: 5px;
+
+    margin: 50px auto 0 auto;
+    padding: 0 10px 0 20px;
+}
+
+.eti_4{  
+    border-top: 4px hsl(212, 86%, 64%) solid;
+    box-shadow: 0px 10px 15px 10px rgb(236, 232, 241)  ;
+    
+    border-radius: 5px;
+
+    margin: 50px auto 0 auto;
+    padding: 0 10px 0 20px;
+}
+
+.lupa{
+    margin: 30px 0 20px 200px;
+    
+}
+
+
+
+.camb{
+    margin-bottom: 0;
+    color: hsl(234, 12%, 34%);
+}
+
+p{
+    margin-top: 10px;
+    font-size: 15px;
+    font-size: 12px;
+
+    color: hsl(180, 62%, 55%);
+}
+
+
+@media (min-width:1024px){
+    body{
+        padding-top: 20px;
+    }
+
+    .descriiption{
+                    
+        width: 580px;   
+      
+    }
+
+    .temas{
+        margin: auto;
+    
+        display: flex;
+        justify-content: center;
+        flex-direction: row;
+    
+        width: 300px;
+        
+        position: relative;
+        left: 11px;
+        
+    
+        
+    }
+
+
+    .eti_1{  
+        border-top: 4px hsl(229, 6%, 66%) solid;
+        box-shadow: 0px 10px 15px 10px rgb(236, 232, 241)  ;
+        
+        border-radius: 5px;
+    
+        position: relative;
+        top: 145px;
+        left: 43%;
+        
+
+        padding: 0 30px 0 30px;
+    }
+    
+     
+    
+    .eti_2{  
+        border-top: 4px hsl(0, 78%, 62%) solid;
+        box-shadow: 0px 10px 15px 10px rgb(236, 232, 241)  ;
+        
+        border-radius: 5px;
+    
+        position: relative;
+        left: 50%;
+
+        
+        padding: 0 30px 0 30px;
+    }
+    
+    
+    .eti_3{  
+        border-top: 4px hsl(34, 97%, 64%) solid;
+        box-shadow: 0px 10px 15px 10px rgb(236, 232, 241)  ;
+        
+        border-radius: 5px;
+    
+        position: relative;
+        top: 260px;
+        right: 175px;
+
+        
+
+        padding: 0 30px 0 30px;
+    }
+
+
+    
+    .eti_4{  
+        border-top: 4px hsl(212, 86%, 64%) solid;
+        box-shadow: 0px 10px 15px 10px rgb(236, 232, 241)  ;
+        
+        border-radius: 5px;
+    
+        position: relative;
+        top: 145px;
+        right: 51%;
+
+
+        padding: 0 30px 0 30px;
+    } 
+}
+
+    

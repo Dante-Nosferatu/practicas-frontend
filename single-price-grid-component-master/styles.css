@@ -1,0 +1,161 @@
+:root{
+    --Karla: "Karla", sans-serif;   
+}
+
+body{
+    font-family: var(--Karla);
+    display: flex;
+    justify-content: center;
+    background-color: hsl(204, 43%, 93%)
+    
+}
+
+.container{
+    width: 325px;
+    margin: 50px 10px;
+}
+
+.parte_blanca{
+    border: solid;
+    border-color: white;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    background-color: white;    
+}
+
+h1{
+    font-family: var(--Karla) ;
+    color: hsl(218, 22%, 67%);
+    margin: 30px 20px;
+}
+
+.try{
+   font-family: var(--Karla) ;
+    color: hsl(71, 73%, 54%);
+    margin: 20px 20px;
+    
+}
+
+.text_blanco{
+    margin: 30px 0px;
+    font-size: 14px;
+    color: hsl(179, 62%, 43%);
+    line-height: 1.5;
+}
+
+.text_blanco{
+    margin: 30px 20px;
+    color: hsl(179, 62%, 43%);
+}
+
+/*  */
+
+.parte_verdeoscuro{
+    border: solid;
+    border-color: hsl(179, 57%, 37%);
+    background-color: hsl(179, 57%, 37%);  
+      
+}
+
+.tittle_verdeoscuro{
+    margin: 20px;
+    color: white;
+}
+
+.sub{
+    color: white;
+    margin: 20px;
+}
+
+.price{
+    color: white;
+    margin: -20px 20px -15px 20px;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.time{
+    display: inline-block;
+    font-size: 20px;
+    font-weight: 300;
+    opacity: 20%;
+    color: white;
+    margin-left: 5px;
+}
+
+
+.price_to_pay{
+    color: white;
+    margin: 10px 20px;
+}
+
+
+.singin{
+    display: flex;
+    justify-content: center;
+    margin: 20px 20px;
+    padding: 15px;
+    border-radius: 5px;
+    
+    text-decoration: none;
+    color: white;
+    background-color: hsl(71, 73%, 54%);
+    
+}
+
+.parte_verdeclaro{    
+    background-color:   hsl(179, 62%, 43%);    
+}
+
+.tittle_verdeclaro{
+    margin: 0;
+    color: white;
+    padding: 20px 20px;
+}
+
+.text_verdeclaro{
+    margin: 0px 20px;
+    padding: 0 0px 20px 0;
+    font-size: 14px;
+    color: hsl(204, 43%, 93%);
+    line-height: 1.5;
+    width: 230px;
+    
+}
+
+
+@media (min-width:768px){
+        
+    .container{
+        width: 550px;
+        display: flex;
+        flex-direction: row;
+        position: static;
+
+        
+    }
+
+
+    .desk{
+        display: flex;
+        
+        position: absolute;
+        top: 270px;
+        width: 550px;
+    }
+
+    .text_blanco{
+        margin: 0 20px 40px;
+    }
+
+
+    .parte_verdeoscuro{
+        border-bottom-left-radius: 10px ;
+    }
+
+    .parte_verdeclaro{
+        border-bottom-right-radius: 10px ;
+    }
+
+}
+

@@ -1,0 +1,41 @@
+:root{
+    --Outfit: "Outfit", sans-serif;   
+}
+
+body{
+    font-family: var(--Outfit);
+
+    background-color: hsl(212, 45%, 89%)
+}
+
+
+.QR_container{
+
+    background-color: white;
+    margin: 70px 20px;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.QR_image{
+    width: 280px;
+   border-radius: 10px;
+   
+}
+
+.QR_asd{
+    text-align: center;
+}
+
+
+.Qr_promotion{
+    color: hsl(218, 44%, 22%);
+}
+
+
+.QR_instruc{
+    color: hsl(216, 15%, 48%)    
+}

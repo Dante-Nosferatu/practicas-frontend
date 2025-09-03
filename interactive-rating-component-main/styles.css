@@ -1,0 +1,162 @@
+:root{
+    --Overpass: "Overpass", sans-serif;
+}
+
+body{
+    font-family: var(--Overpass);
+    background-color: hsl(216, 12%, 8%);
+}
+
+
+img{
+    border-radius: 50px;
+    background-color: hsl(214, 18%, 25%);
+    
+
+    padding: 10px;
+   margin-bottom: 15px;
+}
+
+.container{
+    background-color: hsl(213, 19%, 18%);
+    color: white; 
+    margin: 110px auto;
+    padding: 20px;
+    border-radius: 10px;
+
+    
+}
+
+.question_rating{
+    padding: 0px 20px 0px 0;
+    font-size: 30px;
+}
+
+.lettoKnow{
+     color: hsl(217, 12%, 63%);
+}
+
+
+.points{
+    display: flex;
+    justify-content: center;
+}
+
+.rating-button{ 
+    
+    border-radius: 100%;
+    padding: 15px 20px;
+    margin: 10px;
+
+    background-color: hsl(214, 18%, 25%);
+    border: none;
+    color: hsl(217, 12%, 63%);
+}
+
+ .rating-button:hover {
+      background-color: hsl(25, 97%, 53%);
+      color: white;
+    }
+
+
+.sumbbitt{
+     display: flex;
+    justify-content: center;
+
+    margin: 10px;
+}
+
+
+.sumbbit{
+    width: 320px;
+    background-color: hsl(25, 97%, 53%);
+    padding: 10px;
+    border-radius: 50px;
+    border: none;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+ .sumbbit:hover {
+      background-color: white;
+      
+    }
+
+
+
+
+.modal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    opacity: 0;
+    pointer-events: none ;
+}
+
+.modal--show{
+    opacity: 1;
+    pointer-events: unset;
+}
+
+.container_modal{
+background-color: hsl(213, 19%, 18%);
+    color: white; 
+    margin: 110px 15px;
+    padding: 20px;
+    border-radius: 10px;
+}
+    
+
+
+.thank{
+
+    background-color: transparent;
+
+    margin: auto  50px;
+
+}
+
+
+.selectionX{
+     
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: hsl(25, 97%, 53%);
+
+    background-color: hsl(214, 18%, 25%);
+
+    margin: 5px 65px;
+
+    padding: 10px 0;
+
+    border-radius: 50px;
+    
+}
+
+
+.thk{
+   display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    padding: 15px;
+}
+
+
+.tthk{
+
+    text-align: center;
+    color: hsl(217, 12%, 63%);
+}
+
+@media (min-width:375px){
+        
+    .container{
+        width: 300px;
+        
+    }
+}
